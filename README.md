@@ -1,6 +1,6 @@
 # Supervisors
 
-this is a small app using agents for state and supervisors for managing processes startup
+this is a small app using agents for state and supervisors for managing processes 
 
 ```elixir
 # Get the counter's PID
